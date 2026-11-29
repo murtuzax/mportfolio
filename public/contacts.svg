@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- App Icon Rounded Background -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#2563EB"/>
+  <!-- Side Address Book Tabs -->
+  <rect x="52" y="16" width="4" height="8" rx="1.5" fill="#93C5FD"/>
+  <rect x="52" y="28" width="4" height="8" rx="1.5" fill="#60A5FA"/>
+  <rect x="52" y="40" width="4" height="8" rx="1.5" fill="#3B82F6"/>
+  <!-- User Silhouette -->
+  <circle cx="30" cy="25" r="7" fill="#FFFFFF"/>
+  <path d="M18 44c0-6.627 5.373-11 12-11s12 4.373 12 11v2H18v-2z" fill="#FFFFFF"/>
+</svg>

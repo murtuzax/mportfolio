@@ -1,0 +1,45 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Outer Metallic Frame Gradient -->
+    <linearGradient id="frameGrad" x1="256" y1="24" x2="256" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E7EB"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+
+    <!-- Inner Dark Screen Gradient -->
+    <linearGradient id="screenGrad" x1="256" y1="40" x2="256" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+
+    <!-- Subtle Top Gloss Reflection -->
+    <linearGradient id="glossGrad" x1="256" y1="40" x2="256" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Drop Shadow -->
+    <filter id="dropShadow" x="0" y="8" width="512" height="504" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Main Icon Group -->
+  <g filter="url(#dropShadow)">
+    <!-- Outer Squircle Bezel -->
+    <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#frameGrad)"/>
+    
+    <!-- Inner Dark Terminal Screen -->
+    <rect x="38" y="38" width="436" height="436" rx="90" fill="url(#screenGrad)"/>
+    
+    <!-- Gloss Overlay -->
+    <rect x="38" y="38" width="436" height="210" rx="90" fill="url(#glossGrad)"/>
+
+    <!-- Prompt Chevron (>) -->
+    <path d="M126 164L202 224L126 284" stroke="#F4F4F5" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Cursor Underscore (_) -->
+    <line x1="226" y1="284" x2="314" y2="284" stroke="#F4F4F5" stroke-width="28" stroke-linecap="round"/>
+  </g>
+</svg>

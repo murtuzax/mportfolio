@@ -1,0 +1,109 @@
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap');
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.desktop {
+  min-height: 100vh;
+  background-image: url("/images/wallpaper2.webp");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.item {
+  cursor: pointer;
+  transition: opacity 150ms linear;
+}
+
+.item:hover {
+  opacity: 0.8;
+}
+
+/* Dock */
+
+.dock-item {
+  position: relative;
+  transform-origin: bottom center;
+  transition: scale 180ms ease;
+}
+
+.dock-item:hover {
+  scale: 1.5;
+}
+
+.dock-item:hover + .dock-item,
+.dock-item:has(+ .dock-item:hover) {
+  scale: 1.3;
+}
+
+/* Dock tooltips */
+
+.dock-item::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+
+  padding: 3px 7px;
+  border-radius: 6px;
+
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  font-size: 12px;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 150ms ease;
+}
+
+.dock-item:hover::after {
+  opacity: 1;
+}
+
+/* Window controls */
+
+.window-btn {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Window animation */
+
+.app-window {
+  animation: window-open 180ms ease-out;
+}
+
+@keyframes window-open {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
